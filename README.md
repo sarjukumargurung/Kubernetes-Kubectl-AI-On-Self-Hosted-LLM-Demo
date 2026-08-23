@@ -1,13 +1,13 @@
 # Kubernetes-Kubectl-AI-On-Self-Hosted-LLM-Demo
 Kubernetes Kubectl AI On Self-Hosted LLM Backend (llama3) Demo
 
-kubectl-ai orchestrates an automated loop between your natural language input, the AI model, and your local kind cluster running on macOS
+:white_check_mark: kubectl-ai orchestrates an automated loop between your natural language input, the AI model, and your local kind cluster running on macOS
  
-kubectl-ai acts as an intelligent interface, translating user intent into precise Kubernetes operations, making Kubernetes management more accessible and efficient.
+:white_check_mark: kubectl-ai acts as an intelligent interface, translating user intent into precise Kubernetes operations, making Kubernetes management more accessible and efficient
 
-Ollama is a software tool used to run AI models, while Llama 3 is an open-source AI model created by Meta
+:white_check_mark: Ollama is a software tool used to run AI models, while Llama 3 is an open-source AI model created by Meta
 
-To run kubectl-ai with a local kind (Kubernetes in Docker) cluster on macOS, you need to install the dependencies, configure your local cluster, and set up your preferred AI backend
+▶️ To run kubectl-ai with a local kind (Kubernetes in Docker) cluster on macOS, you need to install the dependencies, configure your local cluster, and set up your preferred AI backend
 
 ### Architecture / Workflow
 
